@@ -1,0 +1,19 @@
+# AgentMesh Gateway
+
+> Independent protocol-aware AI coding-agent and model gateway with feasibility-first routing, provider fallback, deterministic policy simulation, observed cost/latency evidence, local quota controls and offline adaptive-routing research.
+
+- [Official project](https://faramarzkowsari.github.io/agentmesh-gateway/)
+- [Source repository](https://github.com/FaramarzKowsari/agentmesh-gateway)
+- [Citation metadata](https://github.com/FaramarzKowsari/agentmesh-gateway/blob/main/CITATION.cff)
+- [Author identity](https://orcid.org/0000-0003-1692-0453)
+
+## Evidence and scope
+
+Use the technical guide and release artifacts for implementation and evaluation details; offline adaptive-routing research is not a guarantee of live-provider performance.
+
+## Primary sources
+
+- [Complete technical guide](https://faramarzkowsari.github.io/agentmesh-gateway/project.html)
+- [v0.3.0 software release](https://doi.org/10.5281/zenodo.22069468)
+
+Use the linked primary materials rather than inferring unpublished results.
